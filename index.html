@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MIKASA-Robo-MMM is a benchmark for memory in mobile manipulation. Explore six kitchen tasks through planner demonstrations.">
+  <title>MIKASA-Robo-MMM · Memory in Mobile Manipulation</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./media/catalog.js" defer></script>
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="frame masthead">
+      <a class="wordmark" href="#top">MIKASA<span>–</span>Robo<span>–</span>MMM</a>
+      <nav aria-label="Main navigation">
+        <a href="#demos">Demos</a>
+        <a href="#benchmark">Benchmark</a>
+        <a href="#results">Results</a>
+        <a class="nav-data" href="https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM">Dataset</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="frame hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <h1 id="page-title">Evaluating memory in mobile manipulation</h1>
+        <div class="hero-intro">
+          <p>MIKASA-Robo-MMM tests whether robot policies can use what they saw or did earlier to make decisions after moving between work areas.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#demos">Explore the demos</a>
+            <a class="button button-secondary" href="https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM">Dataset</a>
+          </div>
+        </div>
+      </div>
+
+      <figure class="story">
+        <figcaption class="story-heading">
+          <strong>SameDrawer</strong>
+          <span>Three moments from one planner rollout</span>
+        </figcaption>
+        <ol class="story-grid">
+          <li>
+            <a class="story-shot" href="#demos" data-story-time="0">
+              <span class="story-image">
+                <img src="./media/same-drawer-cue.jpg" width="768" height="768" alt="DS-Fetch facing a cabinet with its bottom drawer open">
+                <span class="drawer-outline" aria-hidden="true"></span>
+              </span>
+              <span class="story-copy"><strong>See the open drawer</strong><span>The robot closes it before leaving.</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="story-shot" href="#demos" data-story-time="9.5">
+              <span class="story-image">
+                <img src="./media/same-drawer-away.jpg" width="768" height="768" alt="The robot arm above the apple and plate at a different kitchen counter">
+              </span>
+              <span class="story-copy"><strong>Work at another counter</strong><span>The robot places an apple on a plate.</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="story-shot" href="#demos" data-story-time="16.5">
+              <span class="story-image">
+                <img src="./media/same-drawer-return.jpg" width="768" height="768" alt="DS-Fetch has returned to the cabinet and all four drawers are closed">
+              </span>
+              <span class="story-copy"><strong>Return and choose</strong><span>Which of the four closed drawers should it reopen?</span></span>
+            </a>
+          </li>
+        </ol>
+      </figure>
+    </section>
+
+    <section class="demo-section" id="demos" aria-labelledby="demo-title">
+      <div class="frame">
+        <header class="section-heading">
+          <div>
+            <h2 id="demo-title">Task demonstrations</h2>
+            <p>Two planner episodes per task, each shown at 3× speed. Switch head cameras or compare both views in sync.</p>
+          </div>
+        </header>
+
+        <div class="task-tabs" role="tablist" aria-label="Benchmark tasks">
+          <button type="button" role="tab" id="tab-samedrawer" aria-controls="task-panel" aria-selected="true" data-task="samedrawer"><img src="./media/samedrawer.jpg" alt="" loading="lazy">SameDrawer</button>
+          <button type="button" role="tab" id="tab-takeitback" aria-controls="task-panel" aria-selected="false" tabindex="-1" data-task="takeitback"><img src="./media/takeitback.jpg" alt="" loading="lazy">TakeItBack</button>
+          <button type="button" role="tab" id="tab-cabinetsearch" aria-controls="task-panel" aria-selected="false" tabindex="-1" data-task="cabinetsearch"><img src="./media/cabinetsearch.jpg" alt="" loading="lazy">CabinetSearch</button>
+          <button type="button" role="tab" id="tab-veggie" aria-controls="task-panel" aria-selected="false" tabindex="-1" data-task="veggie"><img src="./media/veggie.jpg" alt="" loading="lazy">Veggie</button>
+          <button type="button" role="tab" id="tab-seasondish" aria-controls="task-panel" aria-selected="false" tabindex="-1" data-task="seasondish"><img src="./media/seasondish.jpg" alt="" loading="lazy">SeasonDish</button>
+          <button type="button" role="tab" id="tab-depthrecall" aria-controls="task-panel" aria-selected="false" tabindex="-1" data-task="depthrecall"><img src="./media/depthrecall.jpg" alt="" loading="lazy">DepthRecall</button>
+        </div>
+
+        <div class="task-panel" id="task-panel" role="tabpanel" aria-labelledby="tab-samedrawer" tabindex="0">
+          <div class="demo-figure">
+            <div class="demo-controls" hidden>
+              <label>Episode<select id="episode-select"></select></label>
+              <label>Camera<select id="view-select">
+                <option value="left">Left head</option>
+                <option value="right" selected>Right head</option>
+                <option value="split">Both views</option>
+              </select></label>
+            </div>
+            <div class="demo-videos" id="demo-videos">
+              <figure>
+                <video id="demo-video" controls muted playsinline preload="none" poster="./media/samedrawer.jpg"
+                  src="./media/samedrawer.mp4" aria-label="SameDrawer planner demonstration, right head camera"></video>
+                <figcaption class="camera-label" id="primary-camera" hidden>Left head camera</figcaption>
+              </figure>
+              <figure id="alternate-camera" hidden>
+                <video id="companion-video" muted playsinline preload="none" aria-label="Right head camera synchronized to the main video"></video>
+                <figcaption class="camera-label" id="secondary-camera">Right head camera</figcaption>
+              </figure>
+            </div>
+            <p class="demo-caption" id="demo-caption">Right head camera · Dataset episode 0</p>
+            <p id="media-status" role="status" hidden></p>
+          </div>
+          <div class="task-description">
+            <p class="task-type" id="task-type">Spatial memory</p>
+            <h3 id="task-name">SameDrawer</h3>
+            <p id="task-description">Close the open drawer, place an apple on a plate at another counter, then return and reopen the same drawer.</p>
+            <dl class="memory-detail">
+              <dt>What to remember</dt>
+              <dd id="task-memory">Which drawer was open before all four drawers looked closed.</dd>
+            </dl>
+            <div class="chapters" id="chapters">
+              <h4>Key moments</h4>
+              <div id="chapter-list" class="chapter-list"></div>
+            </div>
+          </div>
+        </div>
+        <noscript><p>The SameDrawer example can be played here. JavaScript enables the gallery controls.</p></noscript>
+      </div>
+    </section>
+
+    <section class="frame benchmark" id="benchmark" aria-labelledby="benchmark-title">
+      <div class="benchmark-copy">
+        <h2 id="benchmark-title">The benchmark</h2>
+        <p>Six kitchen tasks in ManiSkill3 test whether a mobile policy can use past observations and interactions to choose what to do next. The illustrated rollouts come from the motion planners used to collect the training demonstrations.</p>
+        <div class="actions">
+          <a class="button button-primary" href="https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM">LeRobot datasets</a>
+          <a class="button button-secondary" href="https://github.com/jezvgg/MIKASA-Robo-MMM/tree/develop">Benchmark code</a>
+        </div>
+      </div>
+      <dl class="benchmark-facts">
+        <div><dt>Tasks</dt><dd>6</dd></div>
+        <div><dt>Planner demonstrations</dt><dd>6,000</dd></div>
+        <div><dt>Validation seeds per task</dt><dd>100</dd></div>
+      </dl>
+    </section>
+
+    <section class="protocol" aria-labelledby="protocol-title">
+      <div class="frame">
+        <h2 id="protocol-title">Evaluation setup</h2>
+        <dl class="protocol-grid">
+          <div><dt>Observations</dt><dd>Two head cameras, a wrist camera, and 12-dimensional proprioception. The global base pose is a separate diagnostic field.</dd></div>
+          <div><dt>Actions</dt><dd>Policies command the arm, gripper, head, torso, and base. Demonstrations store 13-dimensional actions at 10 Hz.</dd></div>
+          <div><dt>Evaluation seeds</dt><dd>Each task releases 100 planner-verified seeds that are disjoint from its training seeds. The simulator scores task completion.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="frame results" id="results" aria-labelledby="results-title">
+      <header class="section-heading">
+        <h2 id="results-title">Benchmark results</h2>
+        <p>HAMLET achieved the highest mean success rate (10.7%). None of the evaluated policies completed an episode on SameDrawer, SeasonDish, or DepthRecall.</p>
+      </header>
+
+      <p class="results-measure" id="results-measure">Episode success rates (%) over 100 held-out episodes per policy and task. The final column is the unweighted mean across tasks.</p>
+      <div class="results-scroll" role="region" aria-label="Policy success rates" tabindex="0">
+        <table class="results-table" aria-describedby="results-measure">
+          <thead>
+            <tr>
+              <th scope="col">Policy</th>
+              <th scope="col">TakeItBack</th>
+              <th scope="col">SameDrawer</th>
+              <th scope="col">CabinetSearch</th>
+              <th scope="col">Veggie</th>
+              <th scope="col">SeasonDish</th>
+              <th scope="col">DepthRecall</th>
+              <th scope="col">Mean</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">π<sub>0.5</sub> <span class="results-control">Memoryless</span></th>
+              <td>7</td><td>0</td><td>4</td><td>0</td><td>0</td><td>0</td><td>1.8</td>
+            </tr>
+            <tr>
+              <th scope="row">FrameSamp+Modul</th>
+              <td>16</td><td>0</td><td>3</td><td>0</td><td>0</td><td>0</td><td>3.2</td>
+            </tr>
+            <tr>
+              <th scope="row">TokenDrop+Modul</th>
+              <td>8</td><td>0</td><td>3</td><td>0</td><td>0</td><td>0</td><td>1.8</td>
+            </tr>
+            <tr>
+              <th scope="row">HAMLET</th>
+              <td>30</td><td>0</td><td><strong>21</strong></td><td><strong>13</strong></td><td>0</td><td>0</td><td><strong>10.7</strong></td>
+            </tr>
+            <tr>
+              <th scope="row">MemER</th>
+              <td><strong>34</strong></td><td>0</td><td>6</td><td>3</td><td>0</td><td>0</td><td>7.2</td>
+            </tr>
+            <tr>
+              <th scope="row">MemoryVLA</th>
+              <td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="frame footer-inner">
+      <a class="wordmark" href="#top">MIKASA<span>–</span>Robo<span>–</span>MMM</a>
+      <nav aria-label="Project resources">
+        <a href="./media/sources.json">Video sources</a>
+        <a href="https://github.com/jezvgg/MIKASA-Robo-MMM/tree/develop">Code</a>
+        <a href="https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM">Dataset</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

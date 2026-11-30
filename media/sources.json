@@ -1,0 +1,260 @@
+{
+  "dataset": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM",
+  "revision": "903715888dbfb77a94261882bad0eb1149553652",
+  "sourceFPS": 10,
+  "speed": 3,
+  "tasks": {
+    "samedrawer": [
+      {
+        "episode": 0,
+        "seed": 9100004,
+        "frames": 597,
+        "defaultCamera": "right",
+        "views": {
+          "left": {
+            "video": "media/samedrawer-0-left.mp4",
+            "poster": "media/samedrawer-0-left.jpg",
+            "sourceOffsetSeconds": 0.0,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/samedrawer/videos/observation.images.left_base_camera_link/chunk-000/file-000.mp4"
+          },
+          "right": {
+            "video": "media/samedrawer.mp4",
+            "poster": "media/samedrawer.jpg",
+            "sourceOffsetSeconds": 0.0,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/samedrawer/videos/observation.images.right_base_camera_link/chunk-000/file-000.mp4"
+          }
+        }
+      },
+      {
+        "episode": 1,
+        "seed": 9100001,
+        "frames": 538,
+        "defaultCamera": "right",
+        "views": {
+          "left": {
+            "video": "media/samedrawer-1-left.mp4",
+            "poster": "media/samedrawer-1-left.jpg",
+            "sourceOffsetSeconds": 59.7,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/samedrawer/videos/observation.images.left_base_camera_link/chunk-000/file-000.mp4"
+          },
+          "right": {
+            "video": "media/samedrawer-1-right.mp4",
+            "poster": "media/samedrawer-1-right.jpg",
+            "sourceOffsetSeconds": 59.7,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/samedrawer/videos/observation.images.right_base_camera_link/chunk-000/file-000.mp4"
+          }
+        }
+      }
+    ],
+    "takeitback": [
+      {
+        "episode": 985,
+        "seed": 21181,
+        "frames": 663,
+        "defaultCamera": "left",
+        "views": {
+          "left": {
+            "video": "media/takeitback.mp4",
+            "poster": "media/takeitback.jpg",
+            "sourceOffsetSeconds": 0.0,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/takeitback/videos/observation.images.left_base_camera_link/chunk-985/file-000.mp4"
+          },
+          "right": {
+            "video": "media/takeitback-985-right.mp4",
+            "poster": "media/takeitback-985-right.jpg",
+            "sourceOffsetSeconds": 0.0,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/takeitback/videos/observation.images.right_base_camera_link/chunk-985/file-000.mp4"
+          }
+        }
+      },
+      {
+        "episode": 986,
+        "seed": 21183,
+        "frames": 706,
+        "defaultCamera": "left",
+        "views": {
+          "left": {
+            "video": "media/takeitback-986-left.mp4",
+            "poster": "media/takeitback-986-left.jpg",
+            "sourceOffsetSeconds": 0.0,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/takeitback/videos/observation.images.left_base_camera_link/chunk-986/file-000.mp4"
+          },
+          "right": {
+            "video": "media/takeitback-986-right.mp4",
+            "poster": "media/takeitback-986-right.jpg",
+            "sourceOffsetSeconds": 0.0,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/takeitback/videos/observation.images.right_base_camera_link/chunk-986/file-000.mp4"
+          }
+        }
+      }
+    ],
+    "cabinetsearch": [
+      {
+        "episode": 0,
+        "seed": 7920700,
+        "frames": 1783,
+        "defaultCamera": "right",
+        "views": {
+          "left": {
+            "video": "media/cabinetsearch-0-left.mp4",
+            "poster": "media/cabinetsearch-0-left.jpg",
+            "sourceOffsetSeconds": 0.0,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/cabinetsearch/videos/observation.images.left_base_camera_link/chunk-000/file-000.mp4"
+          },
+          "right": {
+            "video": "media/cabinetsearch.mp4",
+            "poster": "media/cabinetsearch.jpg",
+            "sourceOffsetSeconds": 0.0,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/cabinetsearch/videos/observation.images.right_base_camera_link/chunk-000/file-000.mp4"
+          }
+        }
+      },
+      {
+        "episode": 1,
+        "seed": 7920701,
+        "frames": 1229,
+        "defaultCamera": "right",
+        "views": {
+          "left": {
+            "video": "media/cabinetsearch-1-left.mp4",
+            "poster": "media/cabinetsearch-1-left.jpg",
+            "sourceOffsetSeconds": 178.3,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/cabinetsearch/videos/observation.images.left_base_camera_link/chunk-000/file-000.mp4"
+          },
+          "right": {
+            "video": "media/cabinetsearch-1-right.mp4",
+            "poster": "media/cabinetsearch-1-right.jpg",
+            "sourceOffsetSeconds": 178.3,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/cabinetsearch/videos/observation.images.right_base_camera_link/chunk-000/file-000.mp4"
+          }
+        }
+      }
+    ],
+    "veggie": [
+      {
+        "episode": 0,
+        "seed": 20000,
+        "frames": 930,
+        "defaultCamera": "left",
+        "views": {
+          "left": {
+            "video": "media/veggie.mp4",
+            "poster": "media/veggie.jpg",
+            "sourceOffsetSeconds": 0.0,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/veggie/videos/observation.images.left_base_camera_link/chunk-000/file-000.mp4"
+          },
+          "right": {
+            "video": "media/veggie-0-right.mp4",
+            "poster": "media/veggie-0-right.jpg",
+            "sourceOffsetSeconds": 0.0,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/veggie/videos/observation.images.right_base_camera_link/chunk-000/file-000.mp4"
+          }
+        }
+      },
+      {
+        "episode": 1,
+        "seed": 20001,
+        "frames": 980,
+        "defaultCamera": "left",
+        "views": {
+          "left": {
+            "video": "media/veggie-1-left.mp4",
+            "poster": "media/veggie-1-left.jpg",
+            "sourceOffsetSeconds": 0.0,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/veggie/videos/observation.images.left_base_camera_link/chunk-001/file-000.mp4"
+          },
+          "right": {
+            "video": "media/veggie-1-right.mp4",
+            "poster": "media/veggie-1-right.jpg",
+            "sourceOffsetSeconds": 0.0,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/veggie/videos/observation.images.right_base_camera_link/chunk-001/file-000.mp4"
+          }
+        }
+      }
+    ],
+    "seasondish": [
+      {
+        "episode": 0,
+        "seed": 6270676,
+        "frames": 571,
+        "defaultCamera": "right",
+        "views": {
+          "left": {
+            "video": "media/seasondish-0-left.mp4",
+            "poster": "media/seasondish-0-left.jpg",
+            "sourceOffsetSeconds": 0.0,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/seasondish/videos/observation.images.left_base_camera_link/chunk-000/file-000.mp4"
+          },
+          "right": {
+            "video": "media/seasondish.mp4",
+            "poster": "media/seasondish.jpg",
+            "sourceOffsetSeconds": 0.0,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/seasondish/videos/observation.images.right_base_camera_link/chunk-000/file-000.mp4"
+          }
+        }
+      },
+      {
+        "episode": 1,
+        "seed": 6270677,
+        "frames": 405,
+        "defaultCamera": "right",
+        "views": {
+          "left": {
+            "video": "media/seasondish-1-left.mp4",
+            "poster": "media/seasondish-1-left.jpg",
+            "sourceOffsetSeconds": 57.1,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/seasondish/videos/observation.images.left_base_camera_link/chunk-000/file-000.mp4"
+          },
+          "right": {
+            "video": "media/seasondish-1-right.mp4",
+            "poster": "media/seasondish-1-right.jpg",
+            "sourceOffsetSeconds": 57.1,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/seasondish/videos/observation.images.right_base_camera_link/chunk-000/file-000.mp4"
+          }
+        }
+      }
+    ],
+    "depthrecall": [
+      {
+        "episode": 0,
+        "seed": 7970400,
+        "frames": 1379,
+        "defaultCamera": "left",
+        "views": {
+          "left": {
+            "video": "media/depthrecall.mp4",
+            "poster": "media/depthrecall.jpg",
+            "sourceOffsetSeconds": 0.0,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/depthrecall/videos/observation.images.left_base_camera_link/chunk-000/file-000.mp4"
+          },
+          "right": {
+            "video": "media/depthrecall-0-right.mp4",
+            "poster": "media/depthrecall-0-right.jpg",
+            "sourceOffsetSeconds": 0.0,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/depthrecall/videos/observation.images.right_base_camera_link/chunk-000/file-000.mp4"
+          }
+        }
+      },
+      {
+        "episode": 1,
+        "seed": 7970401,
+        "frames": 1358,
+        "defaultCamera": "left",
+        "views": {
+          "left": {
+            "video": "media/depthrecall-1-left.mp4",
+            "poster": "media/depthrecall-1-left.jpg",
+            "sourceOffsetSeconds": 137.9,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/depthrecall/videos/observation.images.left_base_camera_link/chunk-000/file-000.mp4"
+          },
+          "right": {
+            "video": "media/depthrecall-1-right.mp4",
+            "poster": "media/depthrecall-1-right.jpg",
+            "sourceOffsetSeconds": 137.9,
+            "source": "https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM/resolve/903715888dbfb77a94261882bad0eb1149553652/depthrecall/videos/observation.images.right_base_camera_link/chunk-000/file-000.mp4"
+          }
+        }
+      }
+    ]
+  }
+}
