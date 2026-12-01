@@ -137,36 +137,6 @@ nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .resource-badge span:last-child { background: #dae6d9; color: var(--green-deep); }
 .resource-paper span:last-child { background: #9e2733; color: white; }
 .resource-data span:last-child { background: #efda89; color: #3e3112; }
-.paper-resources .button { min-height: 44px; }
-.citation-dialog {
-  width: min(42rem, calc(100% - 32px));
-  max-height: calc(100% - 32px);
-  padding: clamp(16px, 4vw, 28px);
-  border: 1px solid var(--line);
-  border-radius: 7px;
-  background: var(--white);
-  color: var(--ink);
-}
-.citation-dialog::backdrop { background: #192c24b3; }
-.citation-heading, .citation-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px 14px;
-}
-.citation-heading { justify-content: space-between; }
-.citation-heading h2 { font-size: 2rem; }
-.citation-dialog button, .paper-resources button { cursor: pointer; }
-.citation-dialog pre {
-  margin-block: 16px;
-  padding: 14px;
-  overflow-wrap: anywhere;
-  white-space: pre-wrap;
-  border-radius: 4px;
-  background: var(--soft);
-  font-size: .875rem;
-}
-.citation-actions p { color: var(--muted); font-size: .875rem; }
 
 .story {
   margin-top: clamp(22px, 4vw, 52px);
@@ -486,6 +456,31 @@ noscript p { margin-top: 15px; }
   font-size: .875rem;
   font-weight: 400;
   color: var(--muted);
+}
+
+.citation {
+  border-top: 1px solid var(--line);
+  padding-block: clamp(32px, 5vw, 60px);
+}
+.citation-heading, .citation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+.citation-heading { justify-content: space-between; }
+.citation-heading h2 { font-size: clamp(2rem, 4vw, 3.1rem); }
+.citation-actions button { cursor: pointer; }
+.citation-actions p { color: var(--muted); font-size: .875rem; }
+.citation pre {
+  margin: 16px 0 0;
+  padding: clamp(14px, 3vw, 24px);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--soft);
+  font-size: .875rem;
 }
 
 .site-footer { border-top: 1px solid var(--line); }

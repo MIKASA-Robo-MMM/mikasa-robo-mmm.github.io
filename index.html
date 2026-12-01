@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="MIKASA-Robo-MMM is a benchmark for memory in mobile manipulation. Explore six kitchen tasks through planner demonstrations.">
   <title>MIKASA-Robo-MMM · Memory in Mobile Manipulation</title>
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=paper-resources">
   <script src="./media/catalog.js" defer></script>
-  <script src="./site.js" defer></script>
+  <script src="./site.js?v=paper-resources" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -46,28 +46,7 @@
         <a class="resource-badge resource-data" href="https://huggingface.co/datasets/MIKASA-Robo-MMM/MIKASA-Robo-MMM">
           <span>Hugging Face</span> <span>Dataset</span>
         </a>
-        <button class="button button-secondary" id="show-citation" type="button" aria-haspopup="dialog" hidden>BibTeX</button>
       </nav>
-
-      <dialog class="citation-dialog" id="citation-dialog" aria-labelledby="citation-title">
-        <header class="citation-heading">
-          <h2 id="citation-title">BibTeX</h2>
-          <form method="dialog"><button class="button button-secondary" type="submit">Close</button></form>
-        </header>
-        <pre id="citation-entry" tabindex="0"><code>@misc{volovikov2026mikasarobommmevaluatingmemorymobile,
-  title={MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation},
-  author={Georgii Volovikov and Dair Nurtayev and Egor Cherepanov and Aleksandr I. Panov and Alexey K. Kovalev},
-  year={2026},
-  eprint={2611.41642},
-  archivePrefix={arXiv},
-  primaryClass={cs.RO},
-  url={https://arxiv.org/abs/2611.41642}
-}</code></pre>
-        <div class="citation-actions">
-          <button class="button button-primary" id="copy-citation" type="button">Copy BibTeX</button>
-          <p id="citation-status" role="status"></p>
-        </div>
-      </dialog>
 
       <figure class="story">
         <figcaption class="story-heading">
@@ -240,6 +219,24 @@
           </tbody>
         </table>
       </div>
+    </section>
+    <section class="frame citation" id="citation" aria-labelledby="citation-title">
+      <header class="citation-heading">
+        <h2 id="citation-title">Citation</h2>
+        <div class="citation-actions">
+          <button class="button button-secondary" id="copy-citation" type="button" hidden>Copy BibTeX</button>
+          <p id="citation-status" role="status"></p>
+        </div>
+      </header>
+      <pre id="citation-entry" tabindex="0"><code>@misc{volovikov2026mikasarobommmevaluatingmemorymobile,
+  title={MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation},
+  author={Georgii Volovikov and Dair Nurtayev and Egor Cherepanov and Aleksandr I. Panov and Alexey K. Kovalev},
+  year={2026},
+  eprint={2611.41642},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2611.41642}
+}</code></pre>
     </section>
   </main>
 
