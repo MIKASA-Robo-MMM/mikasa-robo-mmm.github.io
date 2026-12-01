@@ -112,6 +112,62 @@ nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .button-secondary { border-color: #aab8ad; color: var(--green-deep); }
 .button-secondary:hover { background: var(--soft); }
 
+.paper-resources {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: clamp(20px, 3vw, 34px);
+}
+.resource-badge {
+  display: inline-flex;
+  min-height: 44px;
+  border-radius: 5px;
+  overflow: hidden;
+  background: var(--green-deep);
+  color: white;
+  font-size: .875rem;
+  font-weight: 650;
+}
+.resource-badge span {
+  display: inline-flex;
+  align-items: center;
+  padding-inline: 11px;
+}
+.resource-badge span:last-child { background: #dae6d9; color: var(--green-deep); }
+.resource-paper span:last-child { background: #9e2733; color: white; }
+.resource-data span:last-child { background: #efda89; color: #3e3112; }
+.paper-resources .button { min-height: 44px; }
+.citation-dialog {
+  width: min(42rem, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  padding: clamp(16px, 4vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--white);
+  color: var(--ink);
+}
+.citation-dialog::backdrop { background: #192c24b3; }
+.citation-heading, .citation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+.citation-heading { justify-content: space-between; }
+.citation-heading h2 { font-size: 2rem; }
+.citation-dialog button, .paper-resources button { cursor: pointer; }
+.citation-dialog pre {
+  margin-block: 16px;
+  padding: 14px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  border-radius: 4px;
+  background: var(--soft);
+  font-size: .875rem;
+}
+.citation-actions p { color: var(--muted); font-size: .875rem; }
+
 .story {
   margin-top: clamp(22px, 4vw, 52px);
   padding: 16px;

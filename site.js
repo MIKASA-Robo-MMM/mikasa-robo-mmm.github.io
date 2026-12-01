@@ -1,3 +1,23 @@
+const citationDialog = document.getElementById("citation-dialog");
+const citationToggle = document.getElementById("show-citation");
+const citationEntry = document.getElementById("citation-entry");
+const citationStatus = document.getElementById("citation-status");
+
+citationToggle.hidden = false;
+citationToggle.addEventListener("click", () => {
+  citationStatus.textContent = "";
+  citationDialog.showModal();
+});
+document.getElementById("copy-citation").addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(citationEntry.textContent);
+    citationStatus.textContent = "Copied to clipboard.";
+  } catch {
+    citationStatus.textContent = "Select the citation text to copy it.";
+    citationEntry.focus();
+  }
+});
+
 const tasks = {
   samedrawer: {
     name: "SameDrawer",
